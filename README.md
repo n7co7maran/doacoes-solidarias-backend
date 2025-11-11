@@ -4,3 +4,4 @@
 ✅ CRUD completo de Usuários
 ✅ Endpoint de teste /health
 ✅ Entidades mapeadas via JPA
+✅ Autenticação com token JWT
